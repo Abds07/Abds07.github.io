@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 system-ui,sans-serif;background:#f6f6f4;color:#161616}
+nav{background:#fff;border-bottom:1px solid #ddd}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem;max-width:62rem;margin:auto;padding:.6rem 1rem;list-style:none}
+nav a{display:block;padding:.35rem .75rem;border-radius:.4rem;color:inherit;text-decoration:none}
+nav a:hover{background:#eee}
+nav a[aria-current]{background:var(--c,#161616);color:var(--t,#fff);font-weight:600}
+main{max-width:62rem;margin:auto;padding:1.5rem 1rem 3rem}
+h1{margin:.2rem 0;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+.bandeau{background:var(--c);color:var(--t);padding:1.5rem;border-radius:.6rem;margin-bottom:1.5rem}
+.bandeau p{margin:0}
+.intro{margin:1rem 0 2rem}
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;padding:0;list-style:none}
+.carte{display:flex;flex-direction:column;height:100%;padding:1.25rem;border-radius:.6rem;background:var(--c);color:var(--t);text-decoration:none;transition:transform .15s}
+.carte:hover{transform:translateY(-3px)}
+.carte h2{margin:0}
+.carte span{margin-top:auto;font-weight:700}
+details{background:#fff;border:1px solid #ddd;border-left:.5rem solid var(--c);border-radius:.4rem;margin-bottom:.75rem}
+summary{cursor:pointer;padding:.9rem 1rem}
+summary em{font-style:normal;font-size:.8rem;border:1px solid #999;border-radius:1rem;padding:0 .6rem;white-space:nowrap}
+.corps{padding:0 1rem 1rem}
+.contexte{font-style:italic}
+.avenir{color:#555}
+.galerie{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;align-items:start}
+figure{margin:0}
+figcaption{font-size:.9rem}
+.zoom{display:block;width:100%;padding:0;border:1px solid #ccc;background:#fff;cursor:zoom-in}
+img{display:block;max-width:100%;height:auto;width:100%}
+dialog{max-width:95vw;max-height:95vh;padding:.5rem;border:0;border-radius:.5rem}
+dialog img{width:auto;max-height:80vh;margin:auto}
+dialog::backdrop{background:#000c}
+footer{text-align:center;padding:1.5rem;color:#555}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1a5fd0;outline-offset:2px}
+.saut{position:absolute;left:-999px}
+.saut:focus{left:.5rem;top:.5rem;background:#fff;padding:.5rem}
+@media (prefers-reduced-motion:reduce){.carte{transition:none}}
